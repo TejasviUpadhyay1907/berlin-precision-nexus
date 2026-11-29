@@ -791,6 +791,7 @@ Maharashtra, India<br><a href="tel:+919225539231">+91 92255 39231</a><br><a
           interest: form.querySelector('[name="product"]').value,
           location: form.querySelector('[name="location"]')?.value.trim() || '',
           message: form.querySelector('[name="message"]')?.value.trim() || '',
+          pageUrl: window.location.href,
         };
 
         fetch(SCRIPT_URL, { method: 'POST', body: JSON.stringify(data), mode: 'no-cors' })
